@@ -1,0 +1,5 @@
+conda activate M:\conda_envs\cosyvocie
+cd N:\AI\CosyVoice
+N:
+python webui.py --port 7860 --model_dir pretrained_models/CosyVoice2-0.5B 
+python webui.py --port 7860 --model_dir pretrained_models/CosyVoice-300M-Instruct
